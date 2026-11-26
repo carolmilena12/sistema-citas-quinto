@@ -1,0 +1,4 @@
+CREDENCIALES:
+Rol	        Email	                Contraseña
+admin	        admin@citas.com	        Admin123*
+empleado	empleado@citas.com	Empleado123*
